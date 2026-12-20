@@ -1,0 +1,20 @@
+﻿# Secrets and local environment variables
+.env
+.env.*
+
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+*.class
+venv/
+.venv/
+env/
+
+# Local test PDFs (keep repository lightweight)
+*.pdf
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
